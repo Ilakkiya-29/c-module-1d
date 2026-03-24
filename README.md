@@ -29,4 +29,5 @@ int main()
 # OUTPUT: 
 <img width="380" height="147" alt="image" src="https://github.com/user-attachments/assets/d78bc64a-5556-4130-90af-d4a5cd413243" />
 
-# RESULT: Thus the C program to check whether the given character is vowel or not is executed successfully.
+# RESULT: 
+Thus the C program to check whether the given character is vowel or not is executed successfully.
